@@ -1,0 +1,1 @@
+<?php $page_title='About HireMate'; include 'includes/header.php';  ?><div class='container my-5'><div class='card p-5'><h2 class='fw-bold'>About HireMate</h2><p>HireMate is an advanced online job portal management system made using PHP and MySQL. It helps candidates find jobs and employers manage recruitment digitally.</p></div></div><?php include 'includes/footer.php'; ?>
